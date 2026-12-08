@@ -1,0 +1,18 @@
+{
+  "item.jackos_additional_armaments.trial_upgrade_template": "Ominous Upgrade Template",
+
+  "item.jackos_additional_armaments.heavy_boots": "Heavy Boots",
+
+  "item.jackos_additional_armaments.pillaged_axe": "Pillaged Axe",
+  "item.jackos_additional_armaments.broken_pillaged_axe": "Broken Pillaged Axe",
+  "item.jackos_additional_armaments.piercing_pillaged_axe": "Piercing Pillaged Axe",
+  "item.jackos_additional_armaments.crushing_pillaged_axe": "Crushing Pillaged Axe",
+
+  "effect.jackos_additional_armaments.armor_break": "Armor Break",
+
+  "enchantment.jackos_additional_armaments.bane_of_omens": "Bane of Omens",
+  "enchantment.jackos_additional_armaments.capacitance": "Capacitance",
+  "enchantment.jackos_additional_armaments.increment": "Increment",
+  "enchantment.jackos_additional_armaments.recuperate": "Recuperate",
+  "enchantment.jackos_additional_armaments.ricochet": "Ricochet"
+}

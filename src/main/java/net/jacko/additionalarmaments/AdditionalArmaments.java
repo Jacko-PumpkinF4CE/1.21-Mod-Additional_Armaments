@@ -1,6 +1,12 @@
 package net.jacko.additionalarmaments;
 
 import com.mojang.logging.LogUtils;
+import net.jacko.additionalarmaments.effect.ModEffects;
+import net.jacko.additionalarmaments.enchantment.ModEnchantmentEffects;
+import net.jacko.additionalarmaments.entity.ModEntities;
+import net.jacko.additionalarmaments.item.ModItems;
+import net.jacko.additionalarmaments.loot.ModLootModifiers;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
@@ -31,21 +37,48 @@ public class AdditionalArmaments
         // Register ourselves for server and other game events we are interested in
         MinecraftForge.EVENT_BUS.register(this);
 
+        ModItems.register(modEventBus);
+        ModEntities.register(modEventBus);
+
+        ModEffects.register(modEventBus);
+
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
         // Register our mod's ForgeConfigSpec so that Forge can create and load the config file for us
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+
+        ModLootModifiers.register(modEventBus);
+        ModEnchantmentEffects.register(modEventBus);
+
+
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {
     }
 
-    // Add the example block item to the building blocks tab
+
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
+        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.accept(ModItems.OMINOUS_UPGRADE_TEMPLATE);
+        }
+        if(event.getTabKey() == CreativeModeTabs.COMBAT) {
+            event.accept(ModItems.HEAVY_BOOTS);
+        }
+        if(event.getTabKey() == CreativeModeTabs.COMBAT) {
+            event.accept(ModItems.PILLAGED_AXE);
+        }
+        if(event.getTabKey() == CreativeModeTabs.COMBAT) {
+            event.accept(ModItems.BROKEN_PILLAGED_AXE);
+        }
+        if(event.getTabKey() == CreativeModeTabs.COMBAT) {
+            event.accept(ModItems.PIERCING_PILLAGED_AXE);
+        }
+        if(event.getTabKey() == CreativeModeTabs.COMBAT) {
+            event.accept(ModItems.CRUSHING_PILLAGED_AXE);
+        }
     }
 
-    // You can use SubscribeEvent and let the Event Bus discover methods to call
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {
     }

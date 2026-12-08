@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.jacko.additionalarmaments.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "additionalarmaments.refmap.json",
+  "mixins": [
+    "EnchantmentDefinitionAccessor",
+    "EnchantmentMixin",
+    "EnchantCommandMixin"
+  ],
+  "server": [
+    "EnchantmentMixin",
+    "EnchantCommandMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

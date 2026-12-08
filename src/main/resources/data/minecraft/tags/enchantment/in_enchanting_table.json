@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "jackos_additional_armaments:bane_of_omens",
+    "jackos_additional_armaments:capacitance",
+    "jackos_additional_armaments:increment",
+    "jackos_additional_armaments:recuperate",
+    "jackos_additional_armaments:ricochet"
+  ]
+}
